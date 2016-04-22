@@ -6,6 +6,7 @@ Algolia Realtime Search‎ Set-up
 
 ### Versioning
 
+https://github.com/algolia/docsearch-configs/blob/master/bolt.json
 
 ### Contacts
 * Technical: Fred Doe <fred@example.com>
