@@ -23,7 +23,7 @@ The `version` twig variable has the same content as the version in the URL. With
 
 ### Parser Definitions
 This file tells the parser which base urls, versions and html definitions to use. We can PR changes to it if needed.
-https://github.com/algolia/docsearch-configs/blob/master/bolt.json
+https://github.com/algolia/docsearch-configs/blob/master/configs/bolt.json
 
 ### When We Change/Break Stuff
 
